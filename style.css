@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0, 90, 110, 0.8), rgba(0, 50, 70, 0.9)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* APP CONTAINER */
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* DESKTOP FULL WIDTH */
+@media (min-width: 768px) {
+  .app {
+    max-width: 100%;
+    padding: 40px;
+  }
+}
+
+/* SLIDES */
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+/* TEXT */
+.subtitle {
+  opacity: 0.85;
+  margin-bottom: 15px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  color: black;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+/* LABEL */
+.label {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* AQI VALUE */
+h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+/* STATUS */
+.status {
+  font-weight: bold;
+}
+
+.unhealthy {
+  color: red;
+}
+
+/* PM VALUES */
+.pm-box {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-weight: 500;
+}
+#loc-pm25 ,#loc-pm10{
+  color: grey;
+}
+#mask-pm25,#mask-pm10{
+  color: grey;
+}
+/* BUTTON */
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #003f88;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.nav button {
+  width: 50%;
+}

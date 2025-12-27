@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Pollution Mask</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SLIDES CONTAINER -->
+  <div class="slides">
+
+    <!-- SLIDE 1 : INSIDE MASK -->
+    <section class="slide active">
+      <h2>Hello 👋</h2>
+      <p class="subtitle">Inside Mask Air Quality</p>
+
+      <div class="card">
+        <p class="label">AIR QUALITY INDEX</p>
+        <h1 id="mask-aqi">145</h1>
+        <p id="mask-status" class="status unhealthy">Unhealthy</p>
+
+        <div class="pm-box">
+          <div>PM2.5 - <span id="mask-pm25">54</span></div>
+          <div>PM10 - <span id="mask-pm10">89</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2 : USER LOCATION -->
+    <section class="slide">
+      <h2>Pollution Area</h2>
+      <p class="subtitle">Based on your location</p>
+
+      <div class="card">
+        <p class="label">AIR QUALITY INDEX</p>
+        <h1 id="loc-aqi">--</h1>
+        <p id="loc-status" class="status">--</p>
+
+        <div class="pm-box">
+          <div>PM2.5 - <span id="loc-pm25">--</span></div>
+          <div>PM10 - <span id="loc-pm10">--</span></div>
+        </div>
+      </div>
+
+      <button onclick="getLocation()">Get Location AQI</button>
+    </section>
+
+  </div>
+
+  <!-- NAVIGATION -->
+  <div class="nav">
+    <button onclick="prevSlide()">◀</button>
+    <button onclick="nextSlide()">▶</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
